@@ -1,0 +1,4 @@
+ultralytics==8.4.86
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+streamlit>=1.32.0
